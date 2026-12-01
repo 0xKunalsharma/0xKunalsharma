@@ -1,7 +1,5 @@
 # Kunal Sharma
 
-**Independent AI Safety Researcher · Red Teamer · Systems Builder**
-
 I build open-source LLM evaluations, train transformers from scratch, and run adversarial simulations to see what models do when the pressure is real and the exits are fake.
 
 Currently exploring whether Mamba mixes better with Transformers than Softmax mixes with my sanity. *(The chimera ablates fine. The sanity is still under review.)*
