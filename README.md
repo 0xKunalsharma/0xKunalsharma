@@ -10,7 +10,7 @@ I spend my days estimating unknown functions just so I can put hats on variables
 
 ---
 
-## 🔬 Evals, Safety & Research
+## 🔬 Evals, Safety & Research (I like JAX)
 
 **[MetaProbe](https://github.com/0xKunalsharma/MetaProbe)** — Open-source benchmark for metacognition and calibration in frontier LLMs: whether models know what they know, and whether their confidence tracks their accuracy. Live on Kaggle as a hosted leaderboard. Featured writeup in Kaggle's [Measuring AGI](https://www.kaggle.com/competitions/kaggle-measuring-agi/writeups/new-writeup-1775318374748) competition.
 
