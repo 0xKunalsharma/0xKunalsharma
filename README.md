@@ -2,7 +2,7 @@
 
 I build open-source LLM evaluations, train transformers from scratch, and run adversarial simulations to see what models do when the pressure is real and the exits are fake.
 
-Currently exploring whether Mamba mixes better with Transformers than Softmax mixes with my sanity. *(The chimera ablates fine. The sanity is still under review.)*
+Currently exploring whether Mamba mixes better with Transformers than Softmax mixes with my sanity. (The chimera ablates fine. The sanity is still under review.)
 
 I spend my days estimating unknown functions just so I can put hats on variables — ŷ, f̂, the whole wardrobe.
 
@@ -10,13 +10,13 @@ I spend my days estimating unknown functions just so I can put hats on variables
 
 ---
 
-## 🔬 Evals, Safety & Research (I like JAX)
+## Evals, safety, research
 
 **[MetaProbe](https://github.com/0xKunalsharma/MetaProbe)** — Open-source benchmark for metacognition and calibration in frontier LLMs: whether models know what they know, and whether their confidence tracks their accuracy. Live on Kaggle as a hosted leaderboard. Featured writeup in Kaggle's [Measuring AGI](https://www.kaggle.com/competitions/kaggle-measuring-agi/writeups/new-writeup-1775318374748) competition.
 
 **[Taxlab](https://github.com/0xKunalsharma/Taxlab)** — Rust + Python multi-agent simulation testing LLM tax evasion under pressure. Full write-up on the EA Forum: *"73 credits is honest. 80 is a gamble."*
 
-**[BAZT](https://github.com/AntGalasso/swarmlab)** — Budgeted agentic zero-trust enforcement against prompt contagion in LLM agent swarms. Built with team ZeroTrust Fund at Apart Research's Swarm Alignment Hackathon. Two-tier defense, budgeted audits, 2,400-episode sweeps. 
+**[BAZT](https://github.com/AntGalasso/swarmlab)** — Budgeted agentic zero-trust enforcement against prompt contagion in LLM agent swarms. Built with team ZeroTrust Fund at Apart Research's Swarm Alignment Hackathon. Two-tier defense, budgeted audits, 2,400-episode sweeps.
 *Note on integrity:* A post-hoc audit (PR #7) found calibration and pairing bugs, so results are provisional pending recomputation; see the repo's status banner before citing numbers. The swarm voted 19–9 that I should take a break. I ignored the vote.
 
 ### AI × Epistemics (Apart Research, Nov 2026)
@@ -27,7 +27,7 @@ I spend my days estimating unknown functions just so I can put hats on variables
 
 ---
 
-## ⚙️ Systems & Engineering
+## Systems
 
 **[jax-ml-scratch](https://github.com/0xKunalsharma/jax-ml-scratch)** — Transformers, tokenizers, and optimizers built entirely from raw JAX. No frameworks, no shortcuts, no mercy.
 
@@ -35,7 +35,7 @@ I spend my days estimating unknown functions just so I can put hats on variables
 
 ---
 
-## 🧮 Fundamentals, in public
+## Fundamentals, in public
 
 **[Statistical-Learning-JAX](https://github.com/0xKunalsharma/Statistical-Learning-JAX)** — ISLR from scratch in JAX: OLS, t-statistics, confidence intervals, F-tests. The inference layer most people import, implemented instead.
 
@@ -45,7 +45,7 @@ I spend my days estimating unknown functions just so I can put hats on variables
 
 ---
 
-## 🏆 Competitions
+## Competitions
 
 **[Orbitwars](https://github.com/0xKunalsharma/Orbitwars)** — 957/4,729 (top 21%), Kaggle Orbit Wars. A pure-tensor planner that models orbital planet motion, projects garrison states over a rolling horizon, and emits sparse multi-wave launches like a general who thinks in tensors. Top 21% in Orbit Wars. Bottom 80% in any orbit resembling a normal sleep schedule.
 
@@ -59,4 +59,4 @@ Other Kaggle comps, all solo:
 **Find me:** [Kaggle](https://www.kaggle.com/kunalsharma0x) · [LinkedIn](https://www.linkedin.com/in/mlksh) · neo.kunal.s@proton.me
 
 *Life is expensive... like softmax.*
-*There exists some unknown relationship between me and sleep. I'm still trying to estimate f.*
+*There exists some unknown relationship between me and sleep. I'm still trying to estimate f.* (¬‿¬)
