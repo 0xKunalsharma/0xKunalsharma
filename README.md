@@ -1,4 +1,4 @@
-
+<div align="center">
 
 # Kunal Sharma
 
@@ -6,7 +6,7 @@
 
 *Statistically self-employed.*
 
-
+</div>
 
 I build open-source LLM evaluations, train transformers from scratch, and run adversarial simulations
 to see what models do when the pressure is real and the exits are fake.
@@ -49,6 +49,15 @@ Because "it fits in an email" is the only compression metric my non-ML friends r
 
 **[jax-ml-scratch](https://github.com/0xKunalsharma/jax-ml-scratch)** — Transformers, tokenizers, and optimizers built entirely from raw JAX.
 No frameworks, no shortcuts, no mercy.
+
+## Fundamentals, in public
+
+**[TidalPrime](https://github.com/0xKunalsharma/TidalPrime)** — A stochastic gridworld RL environment in pure JAX and depression. ( ´•̥̥̥ω•̥̥̥` )
+Collect primes while the spawn distribution flips with the tide. Learn the tide, or collect nothing.
+
+**[Statistical-Learning-JAX](https://github.com/0xKunalsharma/Statistical-Learning-JAX)** — ISLR, implemented instead of imported. JAX + Optax, raw SGD included.
+
+**[Algorithms-for-Reinforcement-Learning](https://github.com/0xKunalsharma/Algorithms-for-Reinforcement-Learning)** — Szepesvári's *Algorithms for Reinforcement Learning*, the only way that sticks: implementing things, not just reading them. Tabular Q-learning (ε-greedy, exponential decay) so far.
 
 ## Competitions
 
