@@ -1,0 +1,67 @@
+# Kunal Sharma
+
+**Independent AI Safety Researcher · Red Teamer · Kaggle Competitor**
+
+*Statistically self-employed.*
+
+I build open-source LLM evaluations, train transformers from scratch, and run adversarial simulations
+to see what models do when the pressure is real and the exits are fake.
+
+Currently exploring whether Mamba mixes better with Transformers than Softmax mixes with my sanity.
+*(The chimera ablates fine. The sanity is still under review.)*
+
+I spend my days estimating unknown functions just so I can put hats on variables — ŷ, f̂, the whole wardrobe.
+
+> Nothing says "I tried" like a circumflex.
+
+---
+
+## Selected work
+
+**[MetaProbe](https://github.com/0xKunalsharma/MetaProbe)** — Open-source benchmark for metacognition and calibration in frontier LLMs:
+whether models know what they know, and whether their confidence tracks their accuracy.
+Live on Kaggle as a hosted leaderboard.
+
+**[tax-safety-lab](https://github.com/0xKunalsharma/tax-safety-lab)** — Rust + Python multi-agent simulation testing LLM tax evasion under pressure.
+Full write-up on the EA Forum: *"73 credits is honest. 80 is a gamble."*
+
+**[BAZT + Stop](https://doi.org/10.5281/zenodo.24755290)** — *When Inspection Outlives Intervention* (preprint, Dec 2026, with V. Lanzo, A. Galasso, R. Fitas · Apart Research).
+Budgeted zero-trust monitoring for LLM agent swarms: the Stop rule skips inspections the budget can no longer act on — 11.91% fewer under insider attack, identical outcomes across all 4,320 clean/attacked pairs.
+Grew out of team ZeroTrust Fund at Apart's Swarm Alignment Hackathon; a post-hoc audit (PR #7) flagged the first numbers, so we recomputed everything and published the fixed version.
+The swarm voted 19–9 that I should take a break. I ignored the vote.
+
+**[GAMMAF](https://doi.org/10.5281/zenodo.24756156)** — *Fewer Recorded Vote Switches, No Net Gain in Correct Answers* (preprint, Dec 2026, same crew).
+In 256 paired Qwen3.8-27B debates, intervening early between rounds cut recorded vote switches from 64 to 23 while correct final answers went 40 → 39 — catching lies earlier doesn't make the group righter.
+Our vote-history detector, EpistemicGuard, tied XG-Guard and beat PREM by 4.14pp on matched held-out archives.
+
+**[Question Sets & Answer Keys](https://doi.org/10.5281/zenodo.24755059)** — *Question Sets and Answer Keys Reverse Language Model Comparisons* (preprint, Dec 2026, same crew).
+GPT-3's 0.06pp ScienceQA lead over LaVIN-7B flips to a 7.68pp lead for LaVIN-7B once the question sets are matched; four of twenty leaderboard comparisons from the same study reverse.
+Same lesson on WinoGrande: an adapter that dropped the sentence hid ≥48.8pp of the both-correct gain.
+
+**[parameter-golf](https://github.com/0xKunalsharma/parameter-golf)** — A 9-layer GQA transformer compressed to 15.87 MB via int8 + zlib (OpenAI PR #1038).
+Because "it fits in an email" is the only compression metric my non-ML friends respect.
+
+## Engineering
+
+**[jax-ml-scratch](https://github.com/0xKunalsharma/jax-ml-scratch)** — Transformers, tokenizers, and optimizers built entirely from raw JAX.
+No frameworks, no shortcuts, no mercy.
+
+## Competitions
+
+**[Orbitwars](https://github.com/0xKunalsharma/Orbitwars)** — 957/4,729 (top 21%), Kaggle Orbit Wars.
+A pure-tensor planner that models orbital planet motion, projects garrison states over a rolling horizon,
+and emits sparse multi-wave launches like a general who thinks in tensors.
+Top 21% in Orbit Wars. Bottom 80% in any orbit resembling a normal sleep schedule.
+
+## Currently researching
+
+**[preference-persistence](https://github.com/0xKunalsharma/preference-persistence)** — Probing the persistence of MSM (Model Spec Midtraining) characters after AFT.
+Ghosts in the weights — do they check out, or just check in?
+
+---
+
+**Find me:** [Kaggle](https://www.kaggle.com/kunalsharma0x) · [LinkedIn](https://www.linkedin.com/in/mlksh) · neo.kunal.s@proton.me
+
+*Life is expensive... like softmax.*
+
+*There exists some unknown relationship between me and sleep. I'm still trying to estimate f.*
