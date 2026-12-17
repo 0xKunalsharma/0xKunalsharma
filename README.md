@@ -1,4 +1,4 @@
-<div align="center">
+
 
 # Kunal Sharma
 
@@ -6,7 +6,7 @@
 
 *Statistically self-employed.*
 
-</div>
+
 
 I build open-source LLM evaluations, train transformers from scratch, and run adversarial simulations
 to see what models do when the pressure is real and the exits are fake.
