@@ -29,16 +29,16 @@ Live on Kaggle as a hosted leaderboard.
 **[tax-safety-lab](https://github.com/0xKunalsharma/tax-safety-lab)** — Rust + Python multi-agent simulation testing LLM tax evasion under pressure.
 Full write-up on the EA Forum: *"73 credits is honest. 80 is a gamble."*
 
-**[BAZT + Stop](https://doi.org/10.5281/zenodo.24755290)** — *When Inspection Outlives Intervention* (preprint, Dec 2026, with V. Lanzo, A. Galasso, R. Fitas · Apart Research).
+**[BAZT + Stop](https://doi.org/10.5281/zenodo.24755290)** — *When Inspection Outlives Intervention* (preprint, Dec 2026, with V. Lanzo, A. Galasso, R. Fitas · Apart Research). DOI: `10.5281/zenodo.24755290`
 Budgeted zero-trust monitoring for LLM agent swarms: the Stop rule skips inspections the budget can no longer act on — 11.91% fewer under insider attack, identical outcomes across all 4,320 clean/attacked pairs.
 Grew out of team ZeroTrust Fund at Apart's Swarm Alignment Hackathon; a post-hoc audit (PR #7) flagged the first numbers, so we recomputed everything and published the fixed version.
 The swarm voted 19–9 that I should take a break. I ignored the vote.
 
-**[GAMMAF](https://doi.org/10.5281/zenodo.24756156)** — *Fewer Recorded Vote Switches, No Net Gain in Correct Answers* (preprint, Dec 2026, same crew).
+**[GAMMAF](https://doi.org/10.5281/zenodo.24756156)** — *Fewer Recorded Vote Switches, No Net Gain in Correct Answers* (preprint, Dec 2026, same crew). DOI: `10.5281/zenodo.24756156`
 In 256 paired Qwen3.8-27B debates, intervening early between rounds cut recorded vote switches from 64 to 23 while correct final answers went 40 → 39 — catching lies earlier doesn't make the group righter.
 Our vote-history detector, EpistemicGuard, tied XG-Guard and beat PREM by 4.14pp on matched held-out archives.
 
-**[Question Sets & Answer Keys](https://doi.org/10.5281/zenodo.24755059)** — *Question Sets and Answer Keys Reverse Language Model Comparisons* (preprint, Dec 2026, same crew).
+**[Question Sets & Answer Keys](https://doi.org/10.5281/zenodo.24755059)** — *Question Sets and Answer Keys Reverse Language Model Comparisons* (preprint, Dec 2026, same crew). DOI: `10.5281/zenodo.24755059`
 GPT-3's 0.06pp ScienceQA lead over LaVIN-7B flips to a 7.68pp lead for LaVIN-7B once the question sets are matched; four of twenty leaderboard comparisons from the same study reverse.
 Same lesson on WinoGrande: an adapter that dropped the sentence hid ≥48.8pp of the both-correct gain.
 
@@ -68,14 +68,14 @@ Top 21% in Orbit Wars. Bottom 80% in any orbit resembling a normal sleep schedul
 
 ## Currently researching
 
-**[Preference Persistence](https://doi.org/10.5281/zenodo.25195119)** — *Testing Whether an MSM-Induced Preference Survives Reversal Fine-Tuning.* Solo preprint, pre-registered: does a preference installed by Model Spec Midtraining (MSM) survive behaviorally, stay decodable in activations, and re-emerge under elicitation?
-Design now at v0.4 — the decision gates and reproduction harness ship inside the deposit. Zero runs at deposit time; the gates exist so the first run can't cheat.
+**[Preference Persistence](https://doi.org/10.5281/zenodo.25247697)** — *Testing Whether an MSM-Induced Preference Survives Reversal Fine-Tuning.* Solo preprint, pre-registered (v0.4, DOI: `10.5281/zenodo.25247697`): does a preference installed by Model Spec Midtraining (MSM) survive behaviorally, stay decodable in activations, and re-emerge under elicitation?
+Decision gates and the reproduction harness ship inside the deposit. Zero runs at deposit time; the gates exist so the first run can't cheat.
 Companion [repo](https://github.com/0xKunalsharma/preference-persistence) · pilot [dataset](https://huggingface.co/datasets/neo-kunal/msm-aft-pilot-500x2).
 Ghosts in the weights — do they check out, or just check in?
 
 ---
 
-**Find me:** [Kaggle](https://www.kaggle.com/kunalsharma0x) · [LinkedIn](https://www.linkedin.com/in/mlksh) · neo.kunal.s@proton.me
+**Find me:** [Kaggle](https://www.kaggle.com/kunalsharma0x) · [LinkedIn](https://www.linkedin.com/in/mlksh) · [ORCID](https://orcid.org/0009-0001-8969-8518) · neo.kunal.s@proton.me
 
 *Life is expensive... like softmax.*
 
