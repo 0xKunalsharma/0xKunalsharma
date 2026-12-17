@@ -1,8 +1,12 @@
+<div align="center">
+
 # Kunal Sharma
 
 **Independent AI Safety Researcher · Red Teamer · Kaggle Competitor**
 
 *Statistically self-employed.*
+
+</div>
 
 I build open-source LLM evaluations, train transformers from scratch, and run adversarial simulations
 to see what models do when the pressure is real and the exits are fake.
@@ -55,12 +59,14 @@ Top 21% in Orbit Wars. Bottom 80% in any orbit resembling a normal sleep schedul
 
 ## Currently researching
 
-**[preference-persistence](https://github.com/0xKunalsharma/preference-persistence)** — Probing the persistence of MSM (Model Spec Midtraining) characters after AFT.
+**[Preference Persistence](https://doi.org/10.5281/zenodo.25195119)** — *Testing Whether an MSM-Induced Preference Survives Reversal Fine-Tuning.* Solo preprint, pre-registered: does a preference installed by Model Spec Midtraining (MSM) survive behaviorally, stay decodable in activations, and re-emerge under elicitation?
+Design now at v0.4 — the decision gates and reproduction harness ship inside the deposit. Zero runs at deposit time; the gates exist so the first run can't cheat.
+Companion [repo](https://github.com/0xKunalsharma/preference-persistence) · pilot [dataset](https://huggingface.co/datasets/neo-kunal/msm-aft-pilot-500x2).
 Ghosts in the weights — do they check out, or just check in?
 
 ---
 
-**Find me:** [Kaggle](https://www.kaggle.com/kunalsharma0x) · [LinkedIn](https://www.linkedin.com/in/mlksh) · neo.kunal.s@proton.me
+**Find me:** [Kaggle](https://www.kaggle.com/kunalsharma0x) · [LinkedIn](https://www.linkedin.com/in/mlksh) · [ORCID](https://orcid.org/0009-0001-8969-8518) · neo.kunal.s@proton.me
 
 *Life is expensive... like softmax.*
 
