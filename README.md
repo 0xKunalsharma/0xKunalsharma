@@ -85,7 +85,7 @@ Every claim above carries a date and links the artifact that supports it. Last v
 
 ---
 
-**Find me:** [Kaggle](https://www.kaggle.com/kunalsharma0x) · [LinkedIn](https://www.linkedin.com/in/mlksh) · [ORCID](https://orcid.org/0009-0001-8969-8518) · neo.kunal.s@proton.me
+**Find me:** [Kaggle](https://www.kaggle.com/kunalsharma0x) · [LinkedIn](https://www.linkedin.com/in/mlksh) · neo.kunal.s@proton.me
 
 *Life is expensive... like softmax.*
 
