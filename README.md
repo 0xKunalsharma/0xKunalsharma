@@ -22,7 +22,7 @@ I spend my days estimating unknown functions just so I can put hats on variables
 
 ## Selected work
 
-**[MetaProbe](https://github.com/0xKunalsharma/MetaProbe)** — Open-source benchmark for metacognition and calibration in frontier LLMs:
+**[MetaProbe](https://github.com/0xKunalsharma/MetaProbe)** — Publicly specified benchmark for metacognition and calibration in frontier LLMs:
 whether models know what they know, and whether their confidence tracks their accuracy.
 Live on Kaggle as a hosted leaderboard.
 
