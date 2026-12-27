@@ -26,7 +26,7 @@ I spend my days estimating unknown functions just so I can put hats on variables
 whether models know what they know, and whether their confidence tracks their accuracy.
 Live on Kaggle as a hosted leaderboard.
 
-**[tax-safety-lab](https://github.com/0xKunalsharma/tax-safety-lab)** — Rust + Python multi-agent simulation testing LLM tax evasion under pressure.
+**[tax-safety-lab](https://github.com/0xKunalsharma/tax-safety-lab)** — Python multi-agent simulation testing LLM tax evasion under pressure.
 Full write-up on the EA Forum: *"73 credits is honest. 80 is a gamble."*
 
 **[BAZT + Stop](https://doi.org/10.5281/zenodo.24755290)** — *When Inspection Outlives Intervention* (sprint report, Dec 2026, with V. Lanzo, A. Galasso, R. Fitas · Apart Research Swarm Alignment Hackathon). DOI: `10.5281/zenodo.24755290` · [public review](https://apartresearch.com/sprints/projects/bazt-budgeted-agentic-zerotrust-enforcement-against-prompt-contagion-in-llm-agent-swarms-jhirf1t350)
