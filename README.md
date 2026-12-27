@@ -29,20 +29,22 @@ Live on Kaggle as a hosted leaderboard.
 **[tax-safety-lab](https://github.com/0xKunalsharma/tax-safety-lab)** — Rust + Python multi-agent simulation testing LLM tax evasion under pressure.
 Full write-up on the EA Forum: *"73 credits is honest. 80 is a gamble."*
 
-**[BAZT + Stop](https://doi.org/10.5281/zenodo.24755290)** — *When Inspection Outlives Intervention* (preprint, Dec 2026, with V. Lanzo, A. Galasso, R. Fitas · Apart Research). DOI: `10.5281/zenodo.24755290`
+**[BAZT + Stop](https://doi.org/10.5281/zenodo.24755290)** — *When Inspection Outlives Intervention* (sprint report, Dec 2026, with V. Lanzo, A. Galasso, R. Fitas · Apart Research Swarm Alignment Hackathon). DOI: `10.5281/zenodo.24755290` · [public review](https://apartresearch.com/sprints/projects/bazt-budgeted-agentic-zerotrust-enforcement-against-prompt-contagion-in-llm-agent-swarms-jhirf1t350)
 Budgeted zero-trust monitoring for LLM agent swarms: the Stop rule skips inspections the budget can no longer act on — 11.91% fewer under insider attack, identical outcomes across all 4,320 clean/attacked pairs.
 Grew out of team ZeroTrust Fund at Apart's Swarm Alignment Hackathon; a post-hoc audit (PR #7) flagged the first numbers, so we recomputed everything and published the fixed version.
+
+> Sprint reports: Apart Research publishes participant sprint work and its public reviews. Apart states these are *not* Apart Research publications, and the reviews are *not* peer review.
 The swarm voted 19–9 that I should take a break. I ignored the vote.
 
-**[GAMMAF](https://doi.org/10.5281/zenodo.24756156)** — *Fewer Recorded Vote Switches, No Net Gain in Correct Answers* (preprint, Dec 2026, same crew). DOI: `10.5281/zenodo.24756156`
+**[GAMMAF](https://doi.org/10.5281/zenodo.24756156)** — *Fewer Recorded Vote Switches, No Net Gain in Correct Answers* (sprint report, Dec 2026, same crew · AI x Epistemics Research Sprint). DOI: `10.5281/zenodo.24756156` · [public review](https://apartresearch.com/sprints/projects/fewer-recorded-vote-switches-no-net-gain-in-correct-answers-4oqc50md21) — the reviewer found the live 40 → 39 comparison confounded by prompt construction, since answer-choice text was never passed to the model; disclosed in the deposit as a limitation, rerun open
 In 256 paired Qwen3.8-27B debates, intervening early between rounds cut recorded vote switches from 64 to 23 while correct final answers went 40 → 39 — catching lies earlier doesn't make the group righter.
 Our vote-history detector, EpistemicGuard, tied XG-Guard and beat PREM by 4.14pp on matched held-out archives.
 
-**[Question Sets & Answer Keys](https://doi.org/10.5281/zenodo.24755059)** — *Question Sets and Answer Keys Reverse Language Model Comparisons* (preprint, Dec 2026, same crew). DOI: `10.5281/zenodo.24755059`
+**[Question Sets & Answer Keys](https://doi.org/10.5281/zenodo.24755059)** — *Question Sets and Answer Keys Reverse Language Model Comparisons* (sprint report, Dec 2026, same crew · AI x Epistemics Research Sprint). DOI: `10.5281/zenodo.24755059` · [public review](https://apartresearch.com/sprints/projects/question-sets-and-answer-keys-reverse-language-model-comparisons-dfxbn8lnii)
 GPT-3's 0.06pp ScienceQA lead over LaVIN-7B flips to a 7.68pp lead for LaVIN-7B once the question sets are matched; four of twenty leaderboard comparisons from the same study reverse.
 Same lesson on WinoGrande: an adapter that dropped the sentence hid ≥48.8pp of the both-correct gain.
 
-**[parameter-golf](https://github.com/0xKunalsharma/parameter-golf)** — A 9-layer GQA transformer compressed to 15.87 MB via int8 + zlib (OpenAI PR #1038).
+**[parameter-golf](https://github.com/0xKunalsharma/parameter-golf)** — A 9-layer GQA transformer compressed to 15.87 MB via int8 + zlib (open PR #1038 to openai/parameter-golf — submitted, not merged).
 Because "it fits in an email" is the only compression metric my non-ML friends respect.
 
 ## Engineering
