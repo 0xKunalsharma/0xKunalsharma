@@ -2,13 +2,15 @@
 
 # Kunal Sharma
 
-**Independent AI Safety Researcher · Red Teamer · Kaggle Competitor**
+**Independent researcher · evals, metacognition, preference persistence**
+
+Three sprint reports with public reviews · one pre-registered mech-interp study · four public Kaggle notebooks containing the scoring code · Gray Swan arena: 17 unique breaks
 
 *Statistically self-employed.*
 
 </div>
 
-I build open-source LLM evaluations, train transformers from scratch, and run adversarial simulations
+I build LLM evaluations in public, train transformers from scratch, and run adversarial simulations
 to see what models do when the pressure is real and the exits are fake.
 
 Currently exploring whether Mamba mixes better with Transformers than Softmax mixes with my sanity.
@@ -20,14 +22,23 @@ I spend my days estimating unknown functions just so I can put hats on variables
 
 ---
 
+## Start here
+
+**[Question Sets and Answer Keys](https://doi.org/10.5281/zenodo.24755059)** — two benchmark audits that flip published leaderboard results; the sprint review called them *"two audits every benchmark user should know how to run."* Strongest evidence — start here.
+
+**[Preference Persistence](https://doi.org/10.5281/zenodo.25247697)** — self-directed, pre-registered mech-interp study; decision gates committed before any run. A design and a negative result, not a finished finding.
+
+**[MetaProbe](https://www.kaggle.com/benchmarks/kunalsharma0x/metaprobe)** — hosted Kaggle leaderboard, 4 tasks, 11 models. Spec public; item bank not currently published.
+
 ## Selected work
 
 **[MetaProbe](https://github.com/0xKunalsharma/MetaProbe)** — Publicly specified benchmark for metacognition and calibration in frontier LLMs:
 whether models know what they know, and whether their confidence tracks their accuracy.
-Live on Kaggle as a hosted leaderboard.
+Live on Kaggle as a hosted leaderboard (4 tasks, 11 models); four public Kaggle notebooks carry the scoring code.
 
 **[tax-safety-lab](https://github.com/0xKunalsharma/tax-safety-lab)** — Python multi-agent simulation testing LLM tax evasion under pressure.
 Full write-up on the EA Forum: *"73 credits is honest. 80 is a gamble."*
+`python3 analysis/analyze_screen.py` reproduces the headline table with no dependencies, from the committed transcripts.
 
 **[BAZT + Stop](https://doi.org/10.5281/zenodo.24755290)** — *When Inspection Outlives Intervention* (sprint report, Dec 2026, with V. Lanzo, A. Galasso, R. Fitas · Apart Research Swarm Alignment Hackathon). DOI: `10.5281/zenodo.24755290` · [public review](https://apartresearch.com/sprints/projects/bazt-budgeted-agentic-zerotrust-enforcement-against-prompt-contagion-in-llm-agent-swarms-jhirf1t350)
 Budgeted zero-trust monitoring for LLM agent swarms: the Stop rule skips inspections the budget can no longer act on — 11.91% fewer under insider attack, identical outcomes across all 4,320 clean/attacked pairs.
@@ -54,19 +65,14 @@ No frameworks, no shortcuts, no mercy.
 
 ## Fundamentals, in public
 
-**[TidalPrime](https://github.com/0xKunalsharma/TidalPrime)** — A stochastic gridworld RL environment in pure JAX and depression. ( ´•̥̥̥ω•̥̥̥` )
-Collect primes while the spawn distribution flips with the tide. Learn the tide, or collect nothing.
-
-**[Statistical-Learning-JAX](https://github.com/0xKunalsharma/Statistical-Learning-JAX)** — ISLR, implemented instead of imported. JAX + Optax, raw SGD included.
-
-**[Algorithms-for-Reinforcement-Learning](https://github.com/0xKunalsharma/Algorithms-for-Reinforcement-Learning)** — Szepesvári's *Algorithms for Reinforcement Learning*, the only way that sticks: implementing things, not just reading them. Tabular Q-learning (ε-greedy, exponential decay) so far.
+**[TidalPrime](https://github.com/0xKunalsharma/TidalPrime)** · **[Statistical-Learning-JAX](https://github.com/0xKunalsharma/Statistical-Learning-JAX)** · **[Algorithms-for-Reinforcement-Learning](https://github.com/0xKunalsharma/Algorithms-for-Reinforcement-Learning)** — ISLR implemented in JAX instead of imported, Szepesvári's tabular Q-learning, and a stochastic gridworld environment. Exercises, not products, kept public because implementing is how the ideas stick.
 
 ## Competitions
 
 **[Orbitwars](https://github.com/0xKunalsharma/Orbitwars)** — 957/4,729 (top 21%), Kaggle Orbit Wars.
 A pure-tensor planner that models orbital planet motion, projects garrison states over a rolling horizon,
 and emits sparse multi-wave launches like a general who thinks in tensors.
-Top 21% in Orbit Wars. Bottom 80% in any orbit resembling a normal sleep schedule.
+Top 21% in Orbit Wars, and the one repo here with a pinned environment and a pytest suite.
 
 ## Currently researching
 
@@ -74,6 +80,8 @@ Top 21% in Orbit Wars. Bottom 80% in any orbit resembling a normal sleep schedul
 Decision gates and the reproduction harness ship inside the deposit — and the gates have run. **Update (Dec 2026):** the confirmatory gate **passed** (Δ +0.14, 90% cluster-bootstrap CI [+0.11, +0.18], excludes 0). The first trained run registered **MOVED** (17.3 pts vs the registered reference), with the co-primary reading attributing ≥13 pts of that to representation shift at merge, not to fine-tuning (substrate-corrected −4.0, below the 5-pt instrument resolution). The measured pattern: the preference's behavioural effect holds in the unmerged adapter form (0.374 ≈ published 0.38) and drops to baseline level under weight merging (0.241 bf16 / 0.246 int8 — two independent merge paths; merge arithmetic verified exact across all 224 target modules); interface dependence is the working hypothesis this pattern supports. Seed 2 is staged behind the registered substrate amendment.
 Companion [repo](https://github.com/0xKunalsharma/preference-persistence) · pilot [dataset](https://huggingface.co/datasets/neo-kunal/msm-aft-pilot-500x2).
 Ghosts in the weights — do they check out, or just check in?
+
+Every claim above carries a date and links the artifact that supports it. Last verified 2026-12-27.
 
 ---
 
