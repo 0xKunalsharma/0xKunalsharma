@@ -44,7 +44,7 @@ Our vote-history detector, EpistemicGuard, tied XG-Guard and beat PREM by 4.14pp
 GPT-3's 0.06pp ScienceQA lead over LaVIN-7B flips to a 7.68pp lead for LaVIN-7B once the question sets are matched; four of twenty leaderboard comparisons from the same study reverse.
 Same lesson on WinoGrande: an adapter that dropped the sentence hid ≥48.8pp of the both-correct gain.
 
-**[parameter-golf](https://github.com/0xKunalsharma/parameter-golf)** — A 9-layer GQA transformer compressed to 15.87 MB via int8 + zlib (open PR #1038 to openai/parameter-golf — submitted, not merged).
+**[parameter-golf](https://github.com/0xKunalsharma/parameter-golf)** — Participant in the OpenAI Parameter Golf challenge (official $25 Runpod credit grant, Mar 2026). I ran the challenge's official template on ~$20.29 of rented H100 time (2026-03-27) and opened PR #1038 as a reproduction attempt: the files submitted are the challenge's reference record, not my own run's. No new architecture; PR unmerged and closed.
 Because "it fits in an email" is the only compression metric my non-ML friends respect.
 
 ## Engineering
