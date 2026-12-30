@@ -9,7 +9,7 @@ For research notes, papers, BibTeX, and interactive demos, visit **[my lab noteb
 ### Currently
 
 - **Research:** Developing **[Preference Persistence (v0.4)](https://github.com/0xKunalsharma/preference-persistence)**, a pre-registered mechanistic interpretability study testing whether MSM-induced preferences survive reversal fine-tuning.
-- **Work:** Paid red-teaming with **Mercor**; **Handshake AI** Fellowship.
+- **Work:** Paid red-teaming with **Mercor**; **Handshake AI** Fellowship etc. (doesn't matters lol)
 - **Building:** Mamba–Transformer hybrids and JAX architectures from scratch.
 
 ---
