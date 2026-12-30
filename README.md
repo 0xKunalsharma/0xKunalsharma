@@ -17,6 +17,7 @@ working on **[preference persistence](https://github.com/0xKunalsharma/preferenc
 - **[tax-safety-lab](https://github.com/0xKunalsharma/tax-safety-lab)** — 598 analyzed agent tax filings across 62 setups. 0/473 violations at no target or <=73 credits, 2/125 at 80.
 - **BAZT + Stop** — zero-trust swarm monitoring. skipped inspections the budget couldn't act on anyway: 11.91% fewer checks under insider attack across 4,320 clean/attacked pairs with identical outcomes. [doi:10.5281/zenodo.24755290](https://doi.org/10.5281/zenodo.24755290)
 - **Question Sets and Answer Keys** — matched question sets on ScienceQA flipped GPT-3's 0.06pp lead into a 7.68pp lead for LaVIN-7B (4/20 leaderboard comparisons reverse). also found >=48.8pp hidden both-correct gain from a WinoGrande adapter fix. [doi:10.5281/zenodo.24755059](https://doi.org/10.5281/zenodo.24755059)
+- **upstream bug fix:** [lupantech/ScienceQA#24](https://github.com/lupantech/ScienceQA/issues/24) — 26 of 109 leaderboard rows reported subset scores in `Avg` as all-question averages. maintainer updated the leaderboard and README within 3 days so `Avg` only reflects all 4,241 test questions.
 - **GAMMAF** — in 256 paired debates, early intervention dropped vote switches 64 -> 23 while correct answers went 40 -> 39 (reviewer caught a prompt-construction confound). EpistemicGuard beat PREM by 4.14pp. [doi:10.5281/zenodo.24756156](https://doi.org/10.5281/zenodo.24756156)
 
 also: 4 public kaggle scoring notebooks, and 17 unique breaks in gray swan arena.
