@@ -25,6 +25,8 @@ For research notes, papers, BibTeX, and interactive demos, visit **[my lab noteb
 | **Tern-1** | Low-bit training | 100M-parameter ternary LM (`~25MB`); built a 10-optimizer benchmark and Numba training pipeline. |
 | **[jax-ml-scratch](https://github.com/0xKunalsharma/jax-ml-scratch)** | ML foundations | Transformers, tokenizers, and optimizers implemented in pure JAX. |
 
+**Upstream:** Found a leaderboard bug in [ScienceQA](https://github.com/lupantech/ScienceQA/issues/24) — 26 of 109 rows reported subset scores as all-question averages; maintainers fixed it in 3 days.
+
 ---
 
 ### Find me
