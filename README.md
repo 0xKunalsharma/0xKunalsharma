@@ -1,36 +1,31 @@
-# Kunal Sharma
+# kunal sharma
 
-I'm an independent ML researcher studying how models represent and retain preferences. I also build JAX experiments, benchmarks, and the occasional variable with a hat (`ŷ`, `f̂`).
+i do independent ml research — mostly evals, metacognition, and preference persistence.  
+estimate unknown functions just to put hats on variables ($\hat{y}$, $\hat{f}$). i publish negative results too.
 
-For research notes, papers, BibTeX, and interactive demos, visit **[my lab notebook](https://0xkunalsharma.github.io/)**.
-
----
-
-### Currently
-
-- **Research:** Developing **[Preference Persistence (v0.4)](https://github.com/0xKunalsharma/preference-persistence)**, a pre-registered mechanistic interpretability study testing whether MSM-induced preferences survive reversal fine-tuning.
-- **Work:** Paid red-teaming with **Mercor**; **Handshake AI** Fellowship etc. (doesn't matters lol)
-- **Building:** Mamba–Transformer hybrids and JAX architectures from scratch.
+[lab notebook](https://0xkunalsharma.github.io/) · [linkedin](https://www.linkedin.com/in/mlksh) · [kaggle](#) · [neo.kunal.s@proton.me](mailto:neo.kunal.s@proton.me)
 
 ---
 
-### Selected work
+### right now
+working on **[preference persistence](https://github.com/0xKunalsharma/preference-persistence) (v0.4)** — a pre-registered mech-interp study (569 items, 375-cluster power recompute, zero runs at deposit) checking if an MSM-induced preference survives reversal fine-tuning, stays decodable in activations, and comes back under elicitation. human-designed, agent-executed. [doi:10.5281/zenodo.25247697](https://doi.org/10.5281/zenodo.25247697)
 
-| Project | Focus | Snapshot |
-| :--- | :--- | :--- |
-| **[MetaProbe](https://github.com/0xKunalsharma/MetaProbe)** | Metacognitive evaluation | 128-item benchmark across 4 tasks and 11 frontier models; Claude Sonnet 4.6 led at `0.8528`. |
-| **[Preference Persistence](https://github.com/0xKunalsharma/preference-persistence)** | Mechanistic interpretability / alignment | Pre-registered 497-item study of activation decodability and elicitation under AFT. |
-| **[tax-safety-lab](https://github.com/0xKunalsharma/tax-safety-lab)** | Agent compliance | Simulated 620 tax filings across 62 setups with impossible balance constraints; `2` violations. |
-| **BAZT + Stop** | Swarm monitoring | Zero-trust inspection rule that cut checks by `11.91%` across 4,320 pairs with no outcome loss. |
-| **Tern-1** | Low-bit training | 100M-parameter ternary LM (`~25MB`); built a 10-optimizer benchmark and Numba training pipeline. |
-| **[jax-ml-scratch](https://github.com/0xKunalsharma/jax-ml-scratch)** | ML foundations | Transformers, tokenizers, and optimizers implemented in pure JAX. |
+### things i've put out
+*(none of the sprint reports are peer-reviewed — they're apart research participant reports with open reviews attached)*
 
-**Upstream:** Found a leaderboard bug in [ScienceQA](https://github.com/lupantech/ScienceQA/issues/24) — 26 of 109 rows reported subset scores as all-question averages; maintainers fixed it in 3 days.
+- **[MetaProbe](https://github.com/0xKunalsharma/MetaProbe)** — metacognitive eval on kaggle. 4 tasks, 11 models, spec is public.
+- **[tax-safety-lab](https://github.com/0xKunalsharma/tax-safety-lab)** — 598 analyzed agent tax filings across 62 setups. 0/473 violations at no target or <=73 credits, 2/125 at 80.
+- **BAZT + Stop** — zero-trust swarm monitoring. skipped inspections the budget couldn't act on anyway: 11.91% fewer checks under insider attack across 4,320 clean/attacked pairs with identical outcomes. [doi:10.5281/zenodo.24755290](https://doi.org/10.5281/zenodo.24755290)
+- **Question Sets and Answer Keys** — matched question sets on ScienceQA flipped GPT-3's 0.06pp lead into a 7.68pp lead for LaVIN-7B (4/20 leaderboard comparisons reverse). also found >=48.8pp hidden both-correct gain from a WinoGrande adapter fix. [doi:10.5281/zenodo.24755059](https://doi.org/10.5281/zenodo.24755059)
+- **GAMMAF** — in 256 paired debates, early intervention dropped vote switches 64 -> 23 while correct answers went 40 -> 39 (reviewer caught a prompt-construction confound). EpistemicGuard beat PREM by 4.14pp. [doi:10.5281/zenodo.24756156](https://doi.org/10.5281/zenodo.24756156)
+
+also: 4 public kaggle scoring notebooks, and 17 unique breaks in gray swan arena.
+
+### code & scratch stuff
+- **[Orbitwars](https://github.com/0xKunalsharma/Orbitwars)** — pure-tensor rolling-horizon planner for kaggle's orbit wars (`LB 957/4729`, top 21%). the one repo here with a pinned env and a `pytest` suite.
+- **`jax-ml-scratch`** — transformers, tokenizers, optimizers in raw jax.
+- **[TidalPrime](https://github.com/0xKunalsharma/TidalPrime)**, **`Statistical-Learning-JAX`**, **[Algorithms-for-Reinforcement-Learning](https://github.com/0xKunalsharma/Algorithms-for-Reinforcement-Learning)** — ISLR in jax, tabular q-learning, stochastic gridworld. keeping the exercises public.
 
 ---
 
-### Find me
-
-[Lab Notebook](https://0xkunalsharma.github.io/) · [GitHub](https://github.com/0xKunalsharma) · [MetaProbe on Kaggle](https://www.kaggle.com/benchmarks/kunalsharma0x/metaprobe) · `neo.kunal.s@proton.me`
-
-> *Nothing says “I tried” like a circumflex. Greetings from Antarctica with Tux 🐧.*
+<sub>statistically self-employed · life is expensive... like softmax · greetings from antarctica with tux 🐧</sub>
