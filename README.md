@@ -1,13 +1,6 @@
-```text
-  ___       _  __                 _     _                               
- / _ \__  _| |/ /   _ _ __   __ _| |___| |__   __ _ _ __ _ __ ___   __ _ 
+# Kunal Sharma
 
-| | | \ \/ / ' / | | | '_ \ / _` | / __| '_ \ / _` | '__| '_ ` _ \ / _` |
-| |_| |>  <| . \ |_| | | | | (_| | \__ \ | | | (_| | |  | | | | | | (_| |
- \___//_/\_\_\_|\__,_|_| |_|\__,_|_|___/_| |_|\__,_|_|  |_| |_| |_|\__,_|
-```
-
-Hi, I'm Kunal — an independent ML researcher studying how models represent and retain preferences. I also build JAX experiments, benchmarks, and the occasional variable with a hat (`ŷ`, `f̂`).
+I'm an independent ML researcher studying how models represent and retain preferences. I also build JAX experiments, benchmarks, and the occasional variable with a hat (`ŷ`, `f̂`).
 
 For research notes, papers, BibTeX, and interactive demos, visit **[my lab notebook](https://0xkunalsharma.github.io/)**.
 
