@@ -3,7 +3,7 @@
 i do independent ml research — mostly evals, metacognition, and preference persistence.  
 estimate unknown functions just to put hats on variables ($\hat{y}$, $\hat{f}$). i publish negative results too.
 
-[lab notebook](https://0xkunalsharma.github.io/) · [linkedin](https://www.linkedin.com/in/mlksh) · [kaggle](#) · [neo.kunal.s@proton.me](mailto:neo.kunal.s@proton.me)
+[lab notebook](https://0xkunalsharma.github.io/) · [linkedin](https://www.linkedin.com/in/mlksh) · [kaggle](#) · [site contact](https://0xkunalsharma.github.io/)
 
 ---
 
